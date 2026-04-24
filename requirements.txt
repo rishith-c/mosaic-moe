@@ -1,0 +1,8 @@
+torch>=2.0
+numpy
+streamlit
+altair
+matplotlib
+rich
+tqdm
+pytest

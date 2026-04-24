@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mosaic-moe"
+version = "0.1.0"
+description = "MOSAIC: a Mixture of Experts transformer, from scratch."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "MOSAIC" }]
+dependencies = [
+  "torch>=2.0",
+  "numpy",
+  "streamlit",
+  "altair",
+  "matplotlib",
+  "rich",
+  "tqdm",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+mosaic = "cli:main"
+
+[tool.setuptools]
+py-modules = ["cli", "app"]
+
+[tool.setuptools.packages.find]
+include = ["mosaic*", "data*", "training*", "benchmarks*", "ui*"]
+exclude = ["checkpoints*"]
+
+[tool.pytest.ini_options]
+testpaths = ["training/tests", "mosaic/tests"]

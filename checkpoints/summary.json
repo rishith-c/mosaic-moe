@@ -1,0 +1,7 @@
+{
+  "preset": "nano",
+  "best_val_ce": 0.4201484590768814,
+  "final_train_ce": 0.47352010011672974,
+  "iters": 1200,
+  "vocab_size": 400
+}
